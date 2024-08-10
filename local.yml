@@ -52,7 +52,7 @@ services:
       - myApps_nw
   myapps_nginx:
     build:
-      context: ./docker/local/nginx
+      context: ./docker/production/nginx
       dockerfile: Dockerfile
     image: myapps_nginx
     container_name: myapps_nginx
